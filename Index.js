@@ -1,9 +1,2 @@
-var http = require("http");
-const port = 8000;
+// Simple MyPage Server const http = require('http'); const port = 8000;  const server = http.createServer((req, res) => {   res.writeHead(200, { "Content-Type": "text/html" });   res.end(`     <!DOCTYPE html>     <html lang="en">     <head>       <meta charset="UTF-8">       <meta name="viewport" content="width=device-width, initial-scale=1.0">       <title>Ismail Zaman â€” MyPage</title>       <style>         body {           font-family: Arial, sans-serif;           background: linear-gradient(to right, #89f7fe, #66a6ff);           color: #222;           text-align: center;           margin-top: 100px;         }         h1 {           font-size: 3em;           margin-bottom: 0.5em;         }         p {           font-size: 1.2em;         }         footer {           margin-top: 50px;           color: #555;           font-size: 0.9em;         }       </style>     </head>     <body>       <h1>Hello, I'm Ismail Zaman í ½í±‹</h1>       <p>Welcome to my MyPage web app!</p>       <p>This page is running live on my Goldsmiths VM (<strong>doc161</strong>).</p>       <footer>         <p>Course: Web Applications â€” Lab 3 | Goldsmiths, University of London</p>       </footer>     </body>     </html>   `); });  server.listen(port, () => {   console.log(\`MyPage server running on port \${port}...\`); });
 
-http.createServer(function (req, res) {
-  res.writeHead(200, { "Content-Type": "text/plain" });
-  res.end("Hello World!");
-}).listen(port, function () {
-  console.log(`Node server is running on port ${port}...`);
-});
